@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{5d2b234b-75dd-4d29-9087-644e4f87e9ce}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{a63b3067-bafa-475b-b7b4-27308c76fea2}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{82bce074-9679-45d1-9aae-a2717b1dddc7}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{0d708c0e-ef5b-43e4-adf2-81bee8803914}">
+                        <labels>
+                          <label description="link_id" languagecode="1033" />
+                        </labels>
+                        <control id="woo_link_id" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="woo_link_id" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{f00b16a2-4e66-4d8f-b0e0-869219ff7b75}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{768525c4-ef25-43da-b92e-974ec4b69629}">
+                        <labels>
+                          <label description="link_name" languagecode="1033" />
+                        </labels>
+                        <control id="woo_link_name" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="woo_link_name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{b32cad11-1be8-42af-8bca-3683daa7c2be}">
+                        <labels>
+                          <label description="link_address" languagecode="1033" />
+                        </labels>
+                        <control id="woo_link_address" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="woo_link_address" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

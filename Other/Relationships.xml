@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_woo_browse" />
+  <EntityRelationship Name="business_unit_woo_dinner_main" />
+  <EntityRelationship Name="business_unit_woo_dinner_side" />
+  <EntityRelationship Name="FileAttachment_woo_dinner_main_woo_recipe_file" />
+  <EntityRelationship Name="FileAttachment_woo_dinner_side_woo_recipe_file" />
+  <EntityRelationship Name="lk_woo_browse_createdby" />
+  <EntityRelationship Name="lk_woo_browse_modifiedby" />
+  <EntityRelationship Name="lk_woo_dinner_main_createdby" />
+  <EntityRelationship Name="lk_woo_dinner_main_modifiedby" />
+  <EntityRelationship Name="lk_woo_dinner_side_createdby" />
+  <EntityRelationship Name="lk_woo_dinner_side_modifiedby" />
+  <EntityRelationship Name="owner_woo_browse" />
+  <EntityRelationship Name="owner_woo_dinner_main" />
+  <EntityRelationship Name="owner_woo_dinner_side" />
+  <EntityRelationship Name="team_woo_browse" />
+  <EntityRelationship Name="team_woo_dinner_main" />
+  <EntityRelationship Name="team_woo_dinner_side" />
+  <EntityRelationship Name="user_woo_browse" />
+  <EntityRelationship Name="user_woo_dinner_main" />
+  <EntityRelationship Name="user_woo_dinner_side" />
+</EntityRelationships>
